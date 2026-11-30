@@ -1,0 +1,13 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.11"}
+      - run: sudo apt-get update && sudo apt-get install -y libsndfile1
+      - run: pip install torch --index-url https://download.pytorch.org/whl/cpu
+      - run: pip install transformers accelerate tokenizers soundfile scipy rapidfuzz numpy pandas matplotlib tabulate requests pytest ipython nbformat
+      - run: python -m pytest -q   # fake OpenSLR layout + tiny Whisper: data, download/resume, exact training resume, scoring, pipeline + notebook

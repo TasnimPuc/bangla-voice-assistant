@@ -1,0 +1,18 @@
+torch
+transformers
+accelerate
+bitsandbytes         # 8-bit AdamW for Whisper, 4-bit LLM (GPU)
+soundfile
+scipy
+rapidfuzz
+uroman               # only if the MMS tokenizer asks for romanised input
+numpy
+pandas
+matplotlib
+tabulate
+requests
+openai               # optional: OpenAI-compatible LLM endpoint in the app
+huggingface_hub>=1.3,<2.0
+streamlit>=1.40      # st.audio_input (microphone)
+google-cloud-storage   # optional checkpoint backup
+ipython

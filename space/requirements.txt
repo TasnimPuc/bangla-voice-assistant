@@ -1,0 +1,12 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+transformers
+accelerate
+soundfile
+scipy
+uroman
+numpy
+pandas
+openai
+huggingface_hub
+streamlit>=1.40
