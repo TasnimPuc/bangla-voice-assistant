@@ -1,12 +1,12 @@
 # Repo health: [TasnimPuc/bangla-voice-assistant](https://github.com/TasnimPuc/bangla-voice-assistant)
 
-**Score 49/100 · grade D**  
-![health](https://img.shields.io/badge/health-49%2F100-orange)  
-_2026-11-30T15:32Z · window 90 days · 21 API calls_
+**Score 50/100 · grade D**  
+![health](https://img.shields.io/badge/health-50%2F100-orange)  
+_2026-12-07T04:39Z · window 90 days · 21 API calls_
 
 | Area | Score | |
 |---|---:|---|
-| Activity | 15/25 | `██████░░░░` |
+| Activity | 16.5/25 | `███████░░░` |
 | Community files | 10/20 | `█████░░░░░` |
 | Issue/PR responsiveness | 10/20 | `█████░░░░░` |
 | CI & dependency updates | 12/15 | `████████░░` |
@@ -29,8 +29,8 @@ _2026-11-30T15:32Z · window 90 days · 21 API calls_
 |---|---|
 | Stars / forks | 0 / 0 |
 | Language · licence | Jupyter Notebook · MIT |
-| Days since last push | 0.0 |
-| Commits (90 d / 365 d) | 1 / 1 |
+| Days since last push | 6.55 |
+| Commits (90 d / 365 d) | 2 / 2 |
 | Active authors (90 d / 365 d) | 1 / 1 |
 | Bus factor (50% of commits, 365 d) | 1 |
 | Open issues · stale (>180 d) | 0 · 0 |
@@ -38,7 +38,7 @@ _2026-11-30T15:32Z · window 90 days · 21 API calls_
 | Median days to close issue (180 d) | — |
 | Open PRs · merged (90 d) | 0 · 0 |
 | Median days to merge PR (180 d) | — |
-| Workflows · CI success (last 1 runs) | 2 · 100% |
+| Workflows · CI success (last 2 runs) | 2 · 100% |
 | Dependency bot | — |
 | Releases · last · median gap | 0 · — · — |
 

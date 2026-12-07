@@ -2,7 +2,7 @@
   "metrics": {
     "repo": "TasnimPuc/bangla-voice-assistant",
     "url": "https://github.com/TasnimPuc/bangla-voice-assistant",
-    "generated": "2026-11-30T15:32Z",
+    "generated": "2026-12-07T04:39Z",
     "window_days": 90,
     "description": "Speak Bangla, hear Bangla: Whisper-small fine-tuned on OpenSLR 53 \u2192 Qwen2.5 LLM \u2192 MMS-TTS, with WER vs zero-shot Whisper and a 40-question spoken QA benchmark.",
     "topics": [
@@ -26,10 +26,10 @@
     "stars": 0,
     "forks": 0,
     "created": "2026-11-30T15:30:09Z",
-    "pushed": "2026-11-30T15:30:21Z",
-    "days_since_push": 0.0,
-    "commits_window": 1,
-    "commits_year": 1,
+    "pushed": "2026-11-30T15:33:01Z",
+    "days_since_push": 6.55,
+    "commits_window": 2,
+    "commits_year": 2,
     "commits_capped": false,
     "authors_window": 1,
     "authors_year": 1,
@@ -60,7 +60,7 @@
     "median_issue_close_days": null,
     "median_pr_merge_days": null,
     "workflows": 2,
-    "ci_runs": 1,
+    "ci_runs": 2,
     "ci_success_rate": 1.0,
     "releases": 0,
     "last_release": null,
@@ -69,11 +69,11 @@
     "api_calls": 21
   },
   "health": {
-    "score": 49,
+    "score": 50,
     "grade": "D",
     "parts": {
       "activity": {
-        "score": 15.0,
+        "score": 16.5,
         "max": 25
       },
       "community": {
